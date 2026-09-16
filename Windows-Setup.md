@@ -1,6 +1,6 @@
 ### To install the necessary drivers for the initial flash, start the device manager 
 
-(Press the windows key and enter "device" it, should be the first hit in the search box)
+(Press the windows key and enter "device", it should be the first hit in the search box)
 
 
 <img width="990" height="415" alt="image" src="https://github.com/user-attachments/assets/b04186a2-8b68-454b-915e-40273a19281c" />
